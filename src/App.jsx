@@ -34,8 +34,9 @@ function Shell() {
   useEffect(() => { markIntroPlayed() }, [])
   useEffect(() => {
     setMenuOpen(false)
-    const label = location.pathname.split('/')[1] || 'Home'
-    document.title = `${label.charAt(0).toUpperCase() + label.slice(1)} — ${profile.displayName} · Computer Vision & AI`
+    // The tab title is the page's navigation name; detail pages use their section's name.
+    const section = `/${location.pathname.split('/')[1]}`
+    document.title = navigation.find(([path]) => path === section)?.[1] ?? 'Not found'
     if (shownKey.current === pageKey) settle()
   }, [location.pathname, location.hash])
   const onExitComplete = () => { shownKey.current = transitionKey(locationRef.current.pathname); settle() }

@@ -33,13 +33,13 @@ export function Testimonials() {
   </section>
 }
 
-// Compact certificate list: a small preview or PDF badge, the certificate type and event, and one link.
+// Compact certificate list: a small first-page thumbnail (or PDF badge), the certificate type and event, and one link.
 export function Evidence() { return (<section id="evidence" className="evidence-section section-pad" aria-labelledby="evidence-title">
           <div className="evidence-header"><h2 id="evidence-title">Certificates</h2><p>Proof behind the project and competition milestones.</p></div>
           <ul className="evidence-grid">
             {evidence.map((item) => (
               <li className="evidence-card" key={`${item.title}-${item.type}`}>
-                {item.preview ? <img className="evidence-thumb" src={item.preview.includes('EPICS') ? '/images/optimized/epics-certificate.jpg' : '/images/optimized/oisp-certificate.jpg'} alt="" width="72" height="51" loading="lazy" decoding="async" /> : <span className="evidence-thumb evidence-thumb-pdf mono" aria-hidden="true"><FileText size={18} strokeWidth={1.6} />PDF</span>}
+                {item.thumbnail ? <img className="evidence-thumb" src={item.thumbnail} alt="" width="72" height="51" loading="lazy" decoding="async" /> : <span className="evidence-thumb evidence-thumb-pdf mono" aria-hidden="true"><FileText size={18} strokeWidth={1.6} />PDF</span>}
                 <div className="evidence-card-body">
                   <span className="evidence-type mono">{item.type}</span>
                   <h3>{item.title}</h3>

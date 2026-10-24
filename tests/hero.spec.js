@@ -26,7 +26,7 @@ test('Tom branding uses the preserved pixel asset and the focused hero keeps wor
   await expect(page.getByRole('link', { name: 'Request Resume' })).toHaveAttribute('href', /^mailto:.*Resume/)
   await page.getByRole('link', { name: 'Explore My Work' }).click()
   await expect(page).toHaveURL(/\/projects$/)
-  await expect(page).toHaveTitle(/Tuan Nghia/)
+  await expect(page).toHaveTitle('Projects')
   await page.getByRole('link', { name: 'Tom — home' }).click()
   await page.getByRole('link', { name: 'Selected work', exact: true }).click()
   await expect(page).toHaveURL(/#work$/)

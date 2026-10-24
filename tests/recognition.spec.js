@@ -20,3 +20,18 @@ test('Recognition rows stay compact, show only name and result, and link to thei
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
   expect(await cards.locator('h3').evaluateAll(els => els.every(el => el.scrollHeight <= el.clientHeight + 1))).toBeTruthy()
 })
+
+test('Every certificate shows a first-page image thumbnail that loads', async ({ page }) => {
+  await page.goto('/projects')
+  await page.locator('summary').getByText('Awards & certificates', { exact: true }).click()
+  const thumbs = page.locator('.evidence-card img.evidence-thumb')
+  await expect(thumbs).toHaveCount(4)
+  await expect(page.locator('.evidence-thumb-pdf')).toHaveCount(0)
+  for (const src of await thumbs.evaluateAll(els => els.map(el => el.getAttribute('src')))) expect((await page.request.get(src)).status()).toBe(200)
+})
+
+test('Each page title is the page name from the navigation', async ({ page }) => {
+  for (const [path, title] of [['/', 'Home'], ['/experience', 'Experience'], ['/projects', 'Projects'], ['/projects/aquaguard', 'Projects'], ['/research', 'Research'], ['/education', 'Education']]) {
+    await page.goto(path); await expect(page).toHaveTitle(title)
+  }
+})
