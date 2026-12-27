@@ -48,7 +48,7 @@ async function textContrast(page) {
 }
 test('Neon Dark is the default on every route, with accessible text, even when the OS prefers light', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' })
-  for (const path of ['/', '/experience', '/projects', '/research', '/education', '/#contact', '/projects/aquaguard', '/projects/pothole-surface-reconstruction', '/projects/virtualdouble-ant', '/research/vietnamese-legal-rag']) {
+  for (const path of ['/', '/experience', '/projects', '/research', '/education', '/#contact', '/projects/aquaguard', '/projects/pothole-surface-reconstruction', '/projects/virtualdouble-ant', '/research/gnss-denied-uav-localization']) {
     await page.goto(path); await expect(page.locator('h1')).toHaveCount(1)
     await page.locator('details').evaluateAll(nodes => nodes.forEach(el => el.open = true))
     expect(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme)).toBe('dark')
@@ -59,7 +59,7 @@ test('Neon Dark is the default on every route, with accessible text, even when t
 test('Neon Light keeps every route readable, including expanded content', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('tn-theme', 'light'))
   await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' })
-  for (const path of ['/', '/experience', '/projects', '/research', '/education', '/#contact', '/projects/aquaguard', '/projects/virtualdouble-ant', '/research/vietnamese-legal-rag']) {
+  for (const path of ['/', '/experience', '/projects', '/research', '/education', '/#contact', '/projects/aquaguard', '/projects/virtualdouble-ant', '/research/gnss-denied-uav-localization']) {
     await page.goto(path); await expect(page.locator('h1')).toHaveCount(1)
     await page.locator('details').evaluateAll(nodes => nodes.forEach(el => el.open = true))
     expect(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme)).toBe('light')

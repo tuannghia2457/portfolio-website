@@ -111,6 +111,7 @@ details > summary:hover { color: var(--accent-foreground); text-decoration: unde
 .interest-list h3 { font-size: var(--text-xl); font-weight: var(--weight-semibold); }
 .research-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-block: 24px 64px; }
 .research-card { display: flex; flex-direction: column; gap: 14px; padding: 28px; border: var(--line); border-radius: var(--radius); background: var(--surface); text-decoration: none; transition: border-color var(--duration-fast), transform var(--duration-default); }
+.research-card:only-child { grid-column: 1 / -1; }
 .research-card:hover { color: inherit; border-color: var(--primary); transform: translateY(-3px); }
 .research-card-topline { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted-foreground); }
 .research-stage { padding: 2px 8px; border: 1px solid var(--primary); border-radius: 999px; color: var(--accent-foreground); }

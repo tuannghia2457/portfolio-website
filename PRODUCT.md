@@ -44,7 +44,7 @@ His technology is aimed at real human needs: AquaGuard helps people during flood
 ## Evidence on Hand
 
 - Projects: AquaGuard (live at aquaguard.vn; 1st Place EPICS Season 8, 1st Place OISP Presentation Contest 2025, First Runner-Up Bach Khoa Innovation 2026, Finalist InnoStars, recognition at Leave A Nest) and VirtualDouble / ANT (Finalist, Accessibility Design Competition Hackathon 2026). Data in `src/portfolio-data.js` and `src/project-details.js`.
-- Research: Vietnamese Legal RAG (URA Research Lab) and GNSS-Denied UAV Localization (IMACS) in `src/research.js`; Pothole Surface Reconstruction presented at Current Topics in Mathematics and Industrial Applications 2026 (no paper link or conference certificate yet).
+- Research: GNSS-Denied UAV Localization (IMACS) in `src/research.js`; Pothole Surface Reconstruction presented at Current Topics in Mathematics and Industrial Applications 2026 (no paper link or conference certificate yet).
 - Certificates under `public/images/competitions-certifications/`; Dean's List 2026 certificate; IELTS 8.0; UTS GPA 6.9 / 7.0.
 - Team photo of AquaGuard at `public/images/optimized/aquaguard-team.jpg`.
 - Absent, do not fabricate: collaborator testimonials (drafts are unpublished until Nghia supplies real quotes and names), a resume file, publication links, conference certificate.

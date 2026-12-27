@@ -1,22 +1,6 @@
 // Ongoing research projects, supplied by the owner on 24 October 2026. Kept separate from IVS company work.
 export const research = [
   {
-    slug: 'vietnamese-legal-rag',
-    title: 'Vietnamese Legal RAG',
-    lab: 'URA Research Lab',
-    fields: ['NLP', 'LLMs', 'RAG'],
-    summary: 'Retrieval-augmented question answering for Vietnamese administrative law, grounding every answer in verifiable legal sources.',
-    focus: [
-      'A legal-document pipeline: parsing, semantic chunking, and metadata extraction.',
-      'Hybrid retrieval that combines BM25 with semantic embeddings such as SimCSE.',
-      'Reciprocal Rank Fusion, re-ranking and authority scoring to put the most relevant law first.',
-      'Evaluation of answer accuracy, coverage, and legal-evidence retrieval.',
-    ],
-    goal: 'Answers that cite law a reader can check, with retrieval precise enough that the model hallucinates less.',
-    stage: 'In design',
-    status: 'Researching, designing, and building the RAG pipeline.',
-  },
-  {
     slug: 'gnss-denied-uav-localization',
     title: 'GNSS-Denied UAV Localization',
     lab: 'IMACS',

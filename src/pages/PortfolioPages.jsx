@@ -112,7 +112,7 @@ export function ProjectDetail() {
     <div className="detail-navigation"><Link to="/projects" className="text-link"><ArrowLeft size={16} /> More projects</Link><Link to="/#contact" className="text-link">Discuss this work <ArrowUpRight size={16} /></Link></div>
   </article>
 }
-export function Research() { return <><SectionRail sections={researchSections} /><PageIntro label="Research / Vision & language" title="Research">My research is about machines working from incomplete information: locating a drone without GPS, or answering Vietnamese legal questions with sources you can check.</PageIntro>
+export function Research() { return <><SectionRail sections={researchSections} /><PageIntro label="Research / Vision & robotics" title="Research">My research is about machines working from incomplete information: locating a drone without GPS, or reconstructing a road surface from sparse LiDAR.</PageIntro>
   <section id="research" className="research-page section-pad"><h2>Research interests</h2><div className="interest-list">{['Natural Language Processing', 'Computer Vision', 'Robotics', 'Artificial Intelligence'].map((topic, index) => <div key={topic}><span className="mono">0{index + 1}</span><h3>{topic}</h3></div>)}</div>
     <div id="ongoing-research" className="compact-heading"><h2>Ongoing research</h2></div>
     <div className="research-cards">{research.map(item => <Link className="research-card" to={`/research/${item.slug}`} key={item.slug}>

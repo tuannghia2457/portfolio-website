@@ -74,9 +74,9 @@ test('Focused homepage, navigation, detail pages, and preserved information', as
   await expect(page.locator('.evidence-card img.evidence-thumb')).toHaveCount(6)
   for (const src of await page.locator('.evidence-card img.evidence-thumb').evaluateAll(images => images.map(image => image.getAttribute('src')))) expect((await page.request.get(src)).status()).toBe(200)
   for (const slug of ['aquaguard', 'virtualdouble-ant']) { await page.goto(`/projects/${slug}`); await expect(page.getByRole('heading', { name: 'Technical approach' })).toBeVisible() }
-  await page.goto('/research'); await expect(page.locator('.research-card')).toHaveCount(2)
+  await page.goto('/research'); await expect(page.locator('.research-card')).toHaveCount(1)
   await expect(page.locator('.publication')).toContainText('Current Topics in Mathematics and Industrial Applications 2026')
-  await page.locator('.research-card').first().click(); await expect(page).toHaveURL(/\/research\/vietnamese-legal-rag$/)
+  await page.locator('.research-card').first().click(); await expect(page).toHaveURL(/\/research\/gnss-denied-uav-localization$/)
   await expect(page.getByRole('heading', { name: 'Research focus' })).toBeVisible()
   await page.goto('/missing'); await expect(page.locator('h1')).toContainText('off the path')
   // Each top-level page's main heading is its navigation name.
