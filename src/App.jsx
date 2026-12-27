@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { achievements, profile, timeline, work } from './content'
+import { scrollToHash } from './scroll-to-hash'
 
 const links = [
   ['Email', `mailto:${profile.email}`],
@@ -14,8 +15,7 @@ function ProfileLinks({ items }) {
 }
 
 export default function App() {
-  // The browser looks for the #fragment before React has rendered, so scroll to it once here.
-  useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView() }, [])
+  useEffect(scrollToHash, [])
 
   return <>
     <a className="skip-link" href="#main">Skip to content</a>

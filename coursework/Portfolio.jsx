@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import SectionRail from './SectionRail.jsx'
 import { anchors, courses, evidence } from './evidence.js'
 import { learningPlan as plan } from './learning-plan.js'
+import { scrollToHash } from '../src/scroll-to-hash.js'
 
 const sections = [
   { id: 'intro', title: 'Intro' }, ...plan.goals.map((goal, i) => ({ id: goal.id, title: `Goal ${i + 1}` })),
@@ -48,8 +49,7 @@ function Detail({ item }) {
 }
 
 export default function Portfolio() {
-  // The browser looks for the #fragment before React has rendered, so scroll to it once here.
-  useEffect(() => { document.getElementById(window.location.hash.slice(1))?.scrollIntoView() }, [])
+  useEffect(scrollToHash, [])
 
   return <>
     <a className="skip-link" href="#main">Skip to content</a>

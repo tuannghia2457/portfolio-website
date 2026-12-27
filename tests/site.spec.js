@@ -21,10 +21,16 @@ for (const width of [1280, 768, 390, 320]) {
   })
 }
 
-test('a link to an entry opens the page at that entry', async ({ page }) => {
-  await page.goto('/#aquaguard')
-  await expect(page.getByRole('heading', { name: 'AquaGuard' })).toBeInViewport()
-})
+for (const path of ['/#aquaguard', '/43030#gnss']) {
+  test(`a direct link to ${path} opens at that entry`, async ({ browser }) => {
+    const page = await browser.newPage({ reducedMotion: 'no-preference' })
+    await page.goto(path)
+    const entry = page.locator(path.slice(path.indexOf('#')))
+    await expect.poll(async () => (await entry.boundingBox())?.y).toBeLessThan(110)
+    expect((await entry.boundingBox()).y).toBeGreaterThan(60)
+    await page.close()
+  })
+}
 
 test('the skip link is the first tab stop and moves focus to the content', async ({ page }) => {
   await page.goto('/')
