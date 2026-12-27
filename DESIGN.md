@@ -1,5 +1,7 @@
 # Design
 
+This describes the homepage. The 43030 coursework web in `coursework/` keeps its own original look.
+
 A typeset page, not a product site. It should read like the personal page of a young researcher.
 
 ## Layout

@@ -9,7 +9,8 @@ The user requests automatic commits after each meaningful completed change and a
 On 27 December 2026 Nghia asked for the whole site to be redesigned as one minimal page. This replaces the five-page structure, Neon Dark and Neon Light, the theme toggle, the TOM wordmark, the page-transition curtain and the Smile to Collaborate demo. Do not bring any of them back unless Nghia asks.
 
 - The public site is a single page with anchor links: introduction, selected research and projects (at most four), experience and education, selected achievements, contact. Do not add pages, routes, cards or badges. When something new goes in, something weaker comes out: the page should take one to two minutes to read.
-- Two addresses are kept alive but never linked from the homepage. `/43030` is submitted UTS coursework that a report links to; keep its content and its certificate files. `/admin` is Nghia's sign-in to view or delete photos saved by the retired Smile demo.
+- `/43030` is a separate web: submitted UTS coursework that a report links to. It has its own entry (`43030.html`) and folder (`coursework/`). Nghia asked for it to stay as detailed as it was, so do not trim it; keep its Neon Dark look, its evidence sections and its certificate files. The one-page and design rules here do not apply to it. Never link to it from the homepage.
+- `/admin` is Nghia's sign-in to view or delete photos saved by the retired Smile demo. It is not linked either.
 - Old addresses redirect to the matching anchor in `vercel.json`. Keep those anchors when editing.
 
 ## Content
@@ -17,11 +18,12 @@ On 27 December 2026 Nghia asked for the whole site to be redesigned as one minim
 - Nghia is first an AI student and researcher (computer vision, robotics, trustworthy AI, UAV localization and perception). Odylytics supports that identity and does not lead it.
 - The name is **Nghia Tran (Trần Tuấn Nghĩa)**.
 - All homepage copy lives in `src/content.js` and `src/App.jsx`. Do not invent results, publication links, testimonials or profile URLs. The UAV localization paper is a manuscript in preparation: never call it submitted, accepted or published.
-- `cvUrl` and `scholarUrl` in `src/content.js` are null until Nghia supplies them. Never use a dead link. Email links open drafts and never send.
+- The CV link opens `public/Resume_TranTuanNghia.pdf`, a copy of the master CV in `../Resume`. Nghia chose the full CV over the research one. Copy it again when the master changes.
+- `scholarUrl` in `src/content.js` is null until Nghia supplies it. Never use a dead link. Email links open drafts and never send.
 
 ## Design
 
-Read [DESIGN.md](DESIGN.md) before styling. Color tokens live only in `src/styles.css`; light and dark follow the visitor's system setting.
+Read [DESIGN.md](DESIGN.md) before styling. Homepage color tokens live only in `src/styles.css`; light and dark follow the visitor's system setting.
 
 ## Validation
 

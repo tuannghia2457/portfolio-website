@@ -3,13 +3,10 @@ import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles.css'
 
-// The public site is one page. Two unlinked addresses stay alive: archived UTS coursework that a
-// submitted report points to, and the owner's sign-in to view or delete the smile demo's photos.
-const unlisted = {
-  '/43030': lazy(() => import('./pages/LearningPlan.jsx')),
-  '/admin': lazy(() => import('./pages/AdminPage.jsx')),
-}
-const Page = unlisted[window.location.pathname.replace(/\/$/, '')] ?? App
+// The site is one page. /admin is the owner's unlinked sign-in to view or delete the smile demo's photos.
+// The 43030 coursework web is a separate entry: 43030.html and coursework/.
+const AdminPage = lazy(() => import('./pages/AdminPage.jsx'))
+const Page = /^\/admin\/?$/.test(window.location.pathname) ? AdminPage : App
 
 createRoot(document.getElementById('root')).render(
   <StrictMode><Suspense><Page /></Suspense></StrictMode>,

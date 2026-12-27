@@ -1,10 +1,9 @@
 import { useEffect } from 'react'
 import { achievements, profile, timeline, work } from './content'
 
-const cvRequest = `mailto:${profile.email}?subject=CV%20request&body=Hi%20Nghia%2C%0A%0ACould%20you%20share%20your%20CV%3F`
 const links = [
   ['Email', `mailto:${profile.email}`],
-  profile.cvUrl ? ['CV', profile.cvUrl] : ['Request CV', cvRequest],
+  ['CV', profile.cvUrl],
   ['Google Scholar', profile.scholarUrl],
   ['GitHub', profile.githubUrl],
   ['LinkedIn', profile.linkedinUrl],

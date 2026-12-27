@@ -12,5 +12,8 @@
     { "source": "/contact", "destination": "/#contact", "permanent": true },
     { "source": "/learning-plan", "destination": "/43030", "permanent": true }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/43030", "destination": "/43030.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }

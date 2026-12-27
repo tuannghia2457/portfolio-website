@@ -1,22 +1,30 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
-import { achievements, timeline, work } from '../src/content.js'
-import { learningPlan } from '../src/learning-plan.js'
+import { anchors, evidence } from '../coursework/evidence.js'
+import { learningPlan } from '../coursework/learning-plan.js'
+import { achievements, profile, timeline, work } from '../src/content.js'
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
 const sectionIds = [...read('src/App.jsx').matchAll(/ id="([^"]+)"/g)].map(match => match[1])
 const ids = new Set([...sectionIds, ...work.map(item => item.id), ...achievements.map(item => item.id)])
 
-test('certificate links point at files that exist', () => {
-  const hrefs = JSON.stringify([achievements, timeline, learningPlan]).match(/\/images\/[^"]+/g)
-  assert.ok(hrefs.length > 8)
+test('the CV and every certificate link point at files that exist', () => {
+  const hrefs = [profile.cvUrl, ...JSON.stringify([achievements, timeline, learningPlan, evidence]).match(/\/images\/[^"]+/g)]
+  assert.ok(hrefs.length > 20)
   for (const href of hrefs) assert.ok(existsSync(new URL(`../public${href}`, import.meta.url)), href)
 })
 
-test('links from old addresses and the coursework page land on a real anchor', () => {
-  const targets = [...JSON.parse(read('vercel.json')).redirects.map(item => item.destination), ...JSON.stringify(learningPlan).match(/\/#[a-z0-9-]+/g)]
+test('links from old addresses land on a real homepage anchor', () => {
+  const targets = JSON.parse(read('vercel.json')).redirects.map(item => item.destination)
   for (const target of targets) if (target.includes('#')) assert.ok(ids.has(target.split('#')[1]), target)
+})
+
+test('every evidence link inside the coursework web lands on a section of that web', () => {
+  const targets = learningPlan.goals.flatMap(goal => goal.evidence).filter(item => item.to).map(item => anchors[item.to])
+  const sections = new Set([...evidence.map(item => `#${item.id}`), '#certificates'])
+  assert.ok(targets.length >= 9)
+  for (const target of targets) assert.ok(sections.has(target), String(target))
 })
 
 test('text colors keep at least 4.5:1 contrast in light and dark', () => {

@@ -35,17 +35,34 @@ test('the skip link is the first tab stop and moves focus to the content', async
   await expect(page.locator('main')).toBeFocused()
 })
 
-test('the 43030 coursework page still works and the homepage does not link to it', async ({ page }) => {
+test('the CV link opens a PDF', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await expect(page.locator('a[href*="43030"]')).toHaveCount(0)
-  await page.setViewportSize({ width: 320, height: 800 })
-  await page.goto('/43030')
-  await expect(page.locator('.goal')).toHaveCount(5)
-  expect(await fits(page)).toBe(true)
-  await page.locator('#goal-2').getByRole('link', { name: 'Innate project summary' }).click()
-  await expect(page.getByRole('heading', { name: 'Innate' })).toBeInViewport()
+  const href = await page.locator('#top').getByRole('link', { name: 'CV' }).getAttribute('href')
+  expect((await page.request.get(href)).headers()['content-type']).toContain('application/pdf')
 })
+
+for (const width of [1280, 768, 320]) {
+  test(`the 43030 web is complete and separate from the homepage at ${width}px`, async ({ page }) => {
+    const errors = []
+    page.on('pageerror', error => errors.push(error.message))
+    await page.goto('/')
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await expect(page.locator('a[href*="43030"]')).toHaveCount(0)
+    await page.setViewportSize({ width, height: 800 })
+    await page.goto('/43030')
+    await expect(page.getByRole('heading', { level: 1, name: 'Professional learning portfolio.' })).toBeVisible()
+    await expect(page.locator('.goal')).toHaveCount(5)
+    await expect(page.locator('.detail')).toHaveCount(6)
+    await expect(page.locator('#certificates .card')).toHaveCount(6)
+    await expect(page.locator('#awards .card')).toHaveCount(6)
+    await expect(page.locator('#next li')).toHaveCount(5)
+    expect(await fits(page)).toBe(true)
+    await page.locator('#goal-2').getByRole('link', { name: 'Innate project page' }).click()
+    await expect(page.locator('#innate').getByRole('heading', { name: 'Innate', exact: true })).toBeInViewport()
+    expect(new URL(page.url()).pathname).toBe('/43030')
+    expect(errors).toEqual([])
+  })
+}
 
 test('/admin asks for sign-in or says storage is not configured, and is not linked from the homepage', async ({ page }) => {
   await page.goto('/admin')

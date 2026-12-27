@@ -22,7 +22,8 @@ npm run build
 - `src/content.js`: projects, timeline, achievements and profile links. Edit this to update the site.
 - `src/App.jsx`: the page. `src/styles.css`: all styling and color tokens.
 - `vercel.json`: redirects from the old multi-page addresses to anchors.
-- `src/pages/LearningPlan.jsx`: `/43030`, archived UTS coursework, not linked from the homepage.
+- `public/Resume_TranTuanNghia.pdf`: copy of the master CV in `../Resume`. Replace it when that file changes.
+- `43030.html` and `coursework/`: the separate web at `/43030` for UTS coursework, not linked from the homepage.
 - `src/pages/AdminPage.jsx`, `src/lib/smile-store.js`, `supabase/`: `/admin`, the owner's sign-in to view or delete photos saved by the retired Smile demo. It needs the two variables in `.env.example`.
 
-To publish a CV or a Google Scholar profile, set `cvUrl` or `scholarUrl` in `src/content.js`. The multi-page version of the site is in the git history before 27 December 2026.
+To add a Google Scholar profile, set `scholarUrl` in `src/content.js`. The multi-page version of the site is in the git history before 27 December 2026.

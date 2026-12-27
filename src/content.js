@@ -5,8 +5,8 @@ export const profile = {
   name: 'Nghia Tran',
   vietnameseName: 'Trần Tuấn Nghĩa',
   email: 'trantuannghia2457@gmail.com',
-  // Set to a real public PDF once the owner approves one. Until then the CV link opens an email draft.
-  cvUrl: null,
+  // Copy of the master CV in ../Resume; replace the file when that one changes.
+  cvUrl: '/Resume_TranTuanNghia.pdf',
   // Set when the owner supplies a profile URL. The link is hidden while this is null.
   scholarUrl: null,
   githubUrl: 'https://github.com/tuannghia2457',
