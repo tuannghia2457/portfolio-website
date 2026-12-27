@@ -68,7 +68,7 @@ export const evidence = [
   {
     id: 'gnss', title: 'GNSS-Denied UAV Localization', kind: 'Research', link: { text: 'Code on GitHub', href: 'https://github.com/tuannghia2457/Feature_1_4_nonGPS_sampling_characteristics' },
     summary: 'Locating a drone without GPS, under dense forest canopy or unreliable satellite signal, by matching aerial imagery to reference maps through visual and geometric features.',
-    facts: [['Lab', 'IMACS'], ['Field', 'Computer vision and robotics'], ['Stage', 'In development']],
+    facts: [['Lab', 'IMACS'], ['Field', 'Computer vision and robotics'], ['Stage', 'Paper in preparation']],
     approach: 'Let UAVs keep flying on their own where GNSS is unavailable, using vision and geometry to find their position.',
     approachTitle: 'Goal', listTitle: 'Research focus',
     list: ['Segmentation of terrain features such as forest canopy and rivers.', 'Geometric descriptions of segmented regions with Voronoi diagrams and computational geometry.', 'Shape-based matching, including SABD, between UAV views and reference maps.', 'A query-image pipeline that measures localization error and accuracy.'],

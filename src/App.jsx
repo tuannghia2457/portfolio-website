@@ -44,7 +44,7 @@ export default function App() {
       </section>
 
       <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Selected research and projects</h2>
+        <h2 id="research-title">Research and projects</h2>
         {work.map(item => <article key={item.id} id={item.id} className="entry grid">
           <div>
             <h3>{item.title}</h3>
@@ -68,10 +68,10 @@ export default function App() {
       </section>
 
       <section id="achievements" aria-labelledby="achievements-title">
-        <h2 id="achievements-title">Selected achievements, 2026</h2>
-        <ul className="rows tight">{achievements.map(item => <li key={item.event} id={item.id} className="grid">
+        <h2 id="achievements-title">Achievements</h2>
+        <ul className="rows tight">{achievements.map(item => <li key={item.event} className="grid">
           <strong>{item.result}</strong>
-          <p><a href={item.href}>{item.event}</a>{item.project && <span className="detail">{item.project}</span>}</p>
+          <p>{item.href ? <a href={item.href}>{item.event}</a> : item.event}{item.detail && <span className="detail">{item.detail}</span>}</p>
         </li>)}</ul>
       </section>
     </main>

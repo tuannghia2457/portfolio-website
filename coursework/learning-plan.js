@@ -10,7 +10,7 @@ export const learningPlan = {
     { value: '5', label: 'Learning goals' },
     { value: '180', label: 'Planned hours (A1)' },
     { value: '9', label: 'Course certificates' },
-    { value: '4', label: 'Competition prizes' },
+    { value: '5', label: 'Competition prizes' },
   ],
   pathway: [
     { label: 'Next step', role: 'AI Research Intern, TAO Multi-Modal Model Development', org: 'NVIDIA' },
@@ -23,7 +23,7 @@ export const learningPlan = {
       did: [
         'Completed the University of Helsinki Ethics of AI course (2 ECTS) on fairness, transparency, accountability and privacy.',
         'Applied it in Innate: decided which behavioural signals are necessary, how long to keep them, and how to explain a fraud flag to the user.',
-        'Designed AquaGuard (flood response) around the community it serves; the project won First Prize at the HCMUT OISP Presentation Contest 2025 and a Certificate of Achievement at EPICS 8.',
+        'Designed AquaGuard (flood response) around the community it serves; the project won First Prize at the HCMUT OISP Presentation Contest 2025 and at EPICS 8.',
         'Studied the CARE principles for Indigenous data governance and had a short conversation with an Indigenous Australian at a talk session.',
       ],
       evidence: [
@@ -106,9 +106,10 @@ export const learningPlan = {
     { result: 'Second Prize, Student Track', event: 'MoMo Tech Contest 2026', project: 'Innate', date: '15 Dec 2026', ref: 'A11', href: pdf('MoMo26/TD26-6NVNM4-2.pdf') },
     { result: 'First Place, AI for Business Innovation', event: 'K-Tech College 2026 Hackathon', project: 'Movago', date: '26 Nov 2026', ref: 'A12', href: pdf('KTech26/KTech-Hackathon26_1st-Prize_Certificate.pdf') },
     { result: 'Second Prize, University Category', event: 'Bach Khoa Innovation 2026', project: 'AquaGuard', date: '26 Oct 2026', ref: 'A16' },
-    { result: 'Certificate of Achievement', event: 'EPICS 8, ASU and Dow Vietnam', project: 'AquaGuard', date: '8 May 2026', ref: 'A13', href: pdf('EPICS8/HCMUT%20-%20AquaGuard_Nghia.pdf') },
+    { result: 'First Prize', event: 'EPICS 8, ASU and Dow Vietnam', project: 'AquaGuard', date: '8 May 2026', ref: 'A13', href: pdf('EPICS8/HCMUT%20-%20AquaGuard.pdf') },
     { result: 'First Prize', event: 'HCMUT OISP Presentation Contest 2025', project: 'AquaGuardian', date: '2025', ref: 'A14', href: pdf('OPC25/First%20Prize_AquaGuardian.pdf') },
     { result: 'Dean’s List 2026', event: 'UTS Faculty of Engineering and IT', project: 'Academic', date: '2026', ref: 'A15', href: pdf('UTS/26227165_TuanNghiaTran_DeanList.pdf') },
+    { result: 'Class Representative', event: 'HCMUT–UTS Transnational Program', project: 'Academic' },
   ],
   nextGoals: [
     { by: 'Mar 2027', goal: 'Complete the UTS Indigenous cultural awareness module and apply the CARE principles in a data-governance review of one CV project.' },

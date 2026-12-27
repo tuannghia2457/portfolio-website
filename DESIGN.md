@@ -1,6 +1,6 @@
 # Design
 
-This describes the homepage. The 43030 coursework web in `coursework/` keeps its own original look.
+This covers the homepage and the 43030 coursework web, which share `src/styles.css`. `coursework/coursework.css` only adds what longer entries need: small labels, bullets, a photo and certificate images.
 
 A typeset page, not a product site. It should read like the personal page of a young researcher.
 
