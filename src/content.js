@@ -56,7 +56,7 @@ export const timeline = [
 export const achievements = [
   { result: 'Second Prize', event: 'MoMo Tech Contest, Student Track', detail: 'Innate, 2026', href: certificate('MoMo26/TD26-6NVNM4-2.pdf') },
   { result: 'First Place', event: 'AI for Business Innovation Hackathon, K‑Tech College', detail: 'Movago, 2026', href: certificate('KTech26/KTech-Hackathon26_1st-Prize_Certificate.jpg') },
-  { result: 'Second Prize', event: 'Bach Khoa Innovation, University Category', detail: 'AquaGuard, 2026' },
+  { result: 'Second Prize', event: 'Bach Khoa Innovation, University Category', detail: 'AquaGuard, 2026', href: certificate('BKI26/BKI26_2nd-Prize_Certificate.pdf') },
   { result: 'First Prize', event: 'EPICS Season 8, Arizona State University and Dow Vietnam', detail: 'AquaGuard, 2026', href: certificate('EPICS8/HCMUT%20-%20AquaGuard.pdf') },
   { result: 'First Prize', event: 'OISP Presentation Contest, HCMUT', detail: 'AquaGuard, 2025', href: certificate('OPC25/First%20Prize_AquaGuardian.pdf') },
   { result: 'Dean’s List', event: 'University of Technology Sydney', detail: '2026', href: certificate('UTS/26227165_TuanNghiaTran_DeanList.pdf') },

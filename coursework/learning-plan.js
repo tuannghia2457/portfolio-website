@@ -105,7 +105,7 @@ export const learningPlan = {
   recognition: [
     { result: 'Second Prize, Student Track', event: 'MoMo Tech Contest 2026', project: 'Innate', date: '15 Dec 2026', ref: 'A11', href: pdf('MoMo26/TD26-6NVNM4-2.pdf') },
     { result: 'First Place, AI for Business Innovation', event: 'K-Tech College 2026 Hackathon', project: 'Movago', date: '26 Nov 2026', ref: 'A12', href: pdf('KTech26/KTech-Hackathon26_1st-Prize_Certificate.pdf') },
-    { result: 'Second Prize, University Category', event: 'Bach Khoa Innovation 2026', project: 'AquaGuard', date: '26 Oct 2026', ref: 'A16' },
+    { result: 'Second Prize, University Category', event: 'Bach Khoa Innovation 2026', project: 'AquaGuard', date: '26 Oct 2026', ref: 'A16', href: pdf('BKI26/BKI26_2nd-Prize_Certificate.pdf') },
     { result: 'First Prize', event: 'EPICS 8, ASU and Dow Vietnam', project: 'AquaGuard', date: '8 May 2026', ref: 'A13', href: pdf('EPICS8/HCMUT%20-%20AquaGuard.pdf') },
     { result: 'First Prize', event: 'HCMUT OISP Presentation Contest 2025', project: 'AquaGuardian', date: '2025', ref: 'A14', href: pdf('OPC25/First%20Prize_AquaGuardian.pdf') },
     { result: 'Dean’s List 2026', event: 'UTS Faculty of Engineering and IT', project: 'Academic', date: '2026', ref: 'A15', href: pdf('UTS/26227165_TuanNghiaTran_DeanList.pdf') },

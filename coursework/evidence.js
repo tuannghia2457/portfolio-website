@@ -27,6 +27,7 @@ export const evidence = [
     result: 'First Prize at Engineering Projects in Community Service (EPICS) Season 8 and at the OISP Presentation Contest 2025; Second Prize at Bach Khoa Innovation 2026. Finalist at InnoStars and recognized at Leave a Nest.',
     photo: { src: thumb('aquaguard-team'), alt: 'The AquaGuard team holding their first-place award from EPICS Season 8', caption: 'The AquaGuard team, the day we took first place at EPICS Season 8.' },
     certificates: [
+      { title: 'Bach Khoa Innovation 2026', type: 'Second Prize, University Category', src: thumb('bki-certificate'), href: file('BKI26/BKI26_2nd-Prize_Certificate.pdf') },
       { title: 'EPICS Season 8', type: 'First Prize, team certificate', src: thumb('epics-certificate'), href: file('EPICS8/HCMUT%20-%20AquaGuard.pdf') },
       { title: 'EPICS Season 8', type: 'Personal certificate', src: thumb('epics-personal-certificate'), href: file('EPICS8/HCMUT%20-%20AquaGuard_Nghia.pdf') },
       { title: 'OISP Presentation Contest 2025', type: 'First Prize certificate', src: thumb('oisp-certificate'), href: file('OPC25/First%20Prize_AquaGuardian.pdf') },
