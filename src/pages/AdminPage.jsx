@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useState } from 'react'
-import { LogOut, RefreshCw, Trash2 } from 'lucide-react'
 import { deleteSmile, listSmiles, smileStorageEnabled, supabase } from '../lib/smile-store'
 import './admin.css'
 
@@ -41,25 +40,24 @@ export default function AdminPage() {
     catch (error) { setStatus(`Couldn’t delete: ${error.message}`) }
   }
 
-  return <section className="admin-page section-pad" aria-labelledby="admin-title">
-    <p className="section-kicker mono">Private / Smile to Collaborate</p>
-    <h1 id="admin-title">Saved smiles<span className="period">.</span></h1>
+  return <main id="main" className="page admin-page" aria-labelledby="admin-title">
+    <h1 id="admin-title">Saved smiles</h1>
     {!smileStorageEnabled ? <p className="admin-note">Smile storage isn’t configured. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY, then rebuild.</p>
       : !ready ? <p className="admin-note" role="status">Checking sign-in…</p>
       : !user ? <form className="admin-login" onSubmit={signIn}>
         <label>Email<input type="email" autoComplete="username" required value={email} onChange={event => setEmail(event.target.value)} /></label>
         <label>Password<input type="password" autoComplete="current-password" required value={password} onChange={event => setPassword(event.target.value)} /></label>
-        <button className="button button-primary" type="submit">Sign in</button>
+        <button type="submit">Sign in</button>
       </form>
-      : <div className="admin-toolbar"><span className="mono">{user.email}</span>
-        <button className="button button-light" onClick={load}><RefreshCw size={16} />Refresh</button>
-        <button className="button button-light" onClick={signOut}><LogOut size={16} />Sign out</button>
+      : <div className="admin-toolbar"><span>{user.email}</span>
+        <button onClick={load}>Refresh</button>
+        <button onClick={signOut}>Sign out</button>
       </div>}
     {status && <p className="admin-note" role="status">{status}</p>}
     {user && <ul className="admin-grid">{smiles.map(row => <li key={row.id}>
       <img src={row.url} alt={`Smile saved ${when.format(new Date(row.created_at))}`} loading="lazy" />
-      <div className="admin-meta"><span>{when.format(new Date(row.created_at))}</span><span className="mono">Smile {Math.round(row.score * 100)}%</span>
-        <button className="admin-delete" onClick={() => remove(row)} aria-label={`Delete smile saved ${when.format(new Date(row.created_at))}`}><Trash2 size={16} /></button></div>
+      <div className="admin-meta"><span>{when.format(new Date(row.created_at))}</span><span>Smile {Math.round(row.score * 100)}%</span>
+        <button onClick={() => remove(row)} aria-label={`Delete smile saved ${when.format(new Date(row.created_at))}`}>Delete</button></div>
     </li>)}</ul>}
-  </section>
+  </main>
 }

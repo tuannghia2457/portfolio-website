@@ -43,7 +43,7 @@ Nice to meet you.
 
 ## 2. Contact & Public Links
 
-**LinkedIn:** https://www.linkedin.com/in/tuannghia0405  
+**LinkedIn:** https://www.linkedin.com/in/tuannghia2457/  
 **Email:** trantuannghia2457@gmail.com  
 **Odylytics:** https://odylytics.com/  
 **AquaGuard:** https://aquaguard.vn/

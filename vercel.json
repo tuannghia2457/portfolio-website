@@ -1,4 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/projects/innate", "destination": "/#innate", "permanent": true },
+    { "source": "/projects/aquaguard", "destination": "/#aquaguard", "permanent": true },
+    { "source": "/projects/movago", "destination": "/#movago", "permanent": true },
+    { "source": "/projects/pothole-surface-reconstruction", "destination": "/#pothole", "permanent": true },
+    { "source": "/projects/:path*", "destination": "/#research", "permanent": true },
+    { "source": "/research/gnss-denied-uav-localization", "destination": "/#gnss", "permanent": true },
+    { "source": "/research/:path*", "destination": "/#research", "permanent": true },
+    { "source": "/(about|experience|education)", "destination": "/#experience", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/learning-plan", "destination": "/43030", "permanent": true }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
