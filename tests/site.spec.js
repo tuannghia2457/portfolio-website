@@ -9,7 +9,7 @@ for (const width of [1280, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 800 })
     await page.goto('/')
     await expect(page.getByRole('heading', { level: 1, name: 'Nghia Tran' })).toBeVisible()
-    await expect(page.locator('#research article')).toHaveCount(5)
+    await expect(page.locator('#research article')).toHaveCount(4)
     await expect(page.locator('#achievements li')).toHaveCount(7)
     expect(await fits(page)).toBe(true)
     for (const link of await page.getByRole('navigation').getByRole('link').all()) {

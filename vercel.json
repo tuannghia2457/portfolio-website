@@ -4,7 +4,6 @@
     { "source": "/projects/innate", "destination": "/#innate", "permanent": true },
     { "source": "/projects/aquaguard", "destination": "/#aquaguard", "permanent": true },
     { "source": "/projects/movago", "destination": "/#movago", "permanent": true },
-    { "source": "/projects/pothole-surface-reconstruction", "destination": "/#pothole", "permanent": true },
     { "source": "/projects/:path*", "destination": "/#research", "permanent": true },
     { "source": "/research/gnss-denied-uav-localization", "destination": "/#gnss", "permanent": true },
     { "source": "/research/:path*", "destination": "/#research", "permanent": true },

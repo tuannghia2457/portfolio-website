@@ -21,11 +21,6 @@ export const work = [
     link: { label: 'Code and data', href: 'https://github.com/tuannghia2457/Feature_1_4_nonGPS_sampling_characteristics' },
   },
   {
-    id: 'pothole', title: 'Pothole surface reconstruction',
-    note: ['IMACS, HCMUT', 'with IVS', '2026'],
-    text: 'Recovering the shape of damaged road surfaces from an RGB camera and sparse 2D LiDAR, with a depth function and monotonic neural networks. I presented this joint work at CTMIA 2026 in Ho Chi Minh City.',
-  },
-  {
     id: 'innate', title: 'Innate',
     note: ['Odylytics', '2026'],
     text: 'Behavioural fraud detection for e-wallets. It scores how a person touches and types during a payment, and explains each decision in plain language.',
