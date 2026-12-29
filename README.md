@@ -1,4 +1,4 @@
-# Nghia Tran, personal website
+# Tuan Nghia, personal website
 
 One page built with React 18 and Vite, deployed by Vercel from `main` to https://tuannghia.odylytics.com.
 

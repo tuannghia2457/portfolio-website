@@ -2,7 +2,7 @@
 const certificate = path => `/images/competitions-certifications/${path}`
 
 export const profile = {
-  name: 'Nghia Tran',
+  name: 'Tuan Nghia',
   vietnameseName: 'Trần Tuấn Nghĩa',
   email: 'trantuannghia2457@gmail.com',
   // Copy of the master CV in ../Resume; replace the file when that one changes.

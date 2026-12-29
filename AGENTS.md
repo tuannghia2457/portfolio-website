@@ -16,7 +16,7 @@ On 27 December 2026 Nghia asked for the whole site to be redesigned as one minim
 ## Content
 
 - Nghia is first an AI student and researcher (computer vision, robotics, trustworthy AI, UAV localization and perception). Odylytics supports that identity and does not lead it.
-- The name is **Nghia Tran (Trần Tuấn Nghĩa)**.
+- The name is **Tuan Nghia (Trần Tuấn Nghĩa)**. On 30 December 2026 Nghia asked for this in place of "Nghia Tran"; do not change it back.
 - All homepage copy lives in `src/content.js` and `src/App.jsx`. Do not invent results, publication links, testimonials or profile URLs. The UAV localization paper is a manuscript in preparation: never call it submitted, accepted or published.
 - The CV link opens `public/Resume_TranTuanNghia.pdf`, a copy of the master CV in `../Resume`. Nghia chose the full CV over the research one. Copy it again when the master changes.
 - `scholarUrl` in `src/content.js` is null until Nghia supplies it. Never use a dead link. Email links open drafts and never send.
